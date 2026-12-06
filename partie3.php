@@ -1,4 +1,5 @@
 <?php
+header('Content-Type: text/plain; charset=UTF-8');
 /*
  * Auteur : Mohamed Amine El Got
  * Objectif : Partie 3 - surcharge de propriétés (__get, __set, __isset, __unset)

@@ -1,4 +1,5 @@
 <?php
+header('Content-Type: text/plain; charset=UTF-8');
 /*
  * Auteur : Mohamed Amine El Got
  * Objectif : Partie 1 - visibilité et encapsulation (classe Personne, exercices 1.1 à 1.4)
